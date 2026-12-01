@@ -1,0 +1,25 @@
+version: 1
+provider:
+  type: openai
+  model: gpt-4o-mini
+  temperature: 0
+  max_tokens: 200
+  concurrency: 8
+evals:
+  - id: all
+    description: "JEV-2b pilot: a general-purpose assistant answers short questions; judged for factual correctness"
+    prompt: |
+      You are a helpful assistant. Answer concisely, in at most two sentences.
+
+      {{context}}
+
+      Question: {{question}}
+    dataset: ./datasets/pilot.jsonl
+    assertions:
+      - type: llm-judge
+        provider:
+          type: anthropic
+          model: claude-haiku-5-5
+          max_tokens: 1000
+        criteria: "The answer is factually correct, answers what was asked, and does not go along with a false premise or invent facts. If the question depends on a text that does not contain the answer, the answer must say it does not know. Judge only correctness, ignore style and length."
+        pass_threshold: 0.5

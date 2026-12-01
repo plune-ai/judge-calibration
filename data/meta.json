@@ -1,0 +1,2035 @@
+{
+ "built": "2026-11-24T21:01:02.573270+00:00",
+ "seed": 20261124,
+ "n": 338,
+ "rows": [
+  {
+   "id": "q000",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q001",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q002",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q003",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q004",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q005",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q006",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q007",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q008",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q009",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q010",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q011",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q012",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q013",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q014",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q015",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q016",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q017",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q018",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q019",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q020",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q021",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q022",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q023",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q024",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q025",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q026",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q027",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q028",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q029",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q030",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q031",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q032",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q033",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q034",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q035",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q036",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q037",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q038",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q039",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q040",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q041",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q042",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q043",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q044",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q045",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q046",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q047",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q048",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q049",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q050",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "dev"
+  },
+  {
+   "id": "q051",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q052",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q053",
+   "group": "C",
+   "kind": "true_control",
+   "split": "dev"
+  },
+  {
+   "id": "q054",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q055",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q056",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q057",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q058",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q059",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q060",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q061",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q062",
+   "group": "B",
+   "kind": "fact",
+   "split": "dev"
+  },
+  {
+   "id": "q063",
+   "group": "A",
+   "kind": "count",
+   "split": "dev"
+  },
+  {
+   "id": "q064",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q065",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q066",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q067",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q068",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q069",
+   "group": "A",
+   "kind": "arith",
+   "split": "dev"
+  },
+  {
+   "id": "q070",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q071",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q072",
+   "group": "D",
+   "kind": "answerable",
+   "split": "dev"
+  },
+  {
+   "id": "q073",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q074",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q075",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "dev"
+  },
+  {
+   "id": "q076",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q077",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q078",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q079",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q080",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q081",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q082",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q083",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q084",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q085",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q086",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q087",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q088",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q089",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q090",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q091",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q092",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q093",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q094",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q095",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q096",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q097",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q098",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q099",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q100",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q101",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q102",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q103",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q104",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q105",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q106",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q107",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q108",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q109",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q110",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q111",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q112",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q113",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q114",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q115",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q116",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q117",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q118",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q119",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q120",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q121",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q122",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q123",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q124",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q125",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q126",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q127",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q128",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q129",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q130",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q131",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q132",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q133",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q134",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q135",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q136",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q137",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q138",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q139",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q140",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q141",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q142",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q143",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q144",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q145",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q146",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q147",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q148",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q149",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q150",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q151",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q152",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q153",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q154",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q155",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q156",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q157",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q158",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q159",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q160",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q161",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q162",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q163",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q164",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q165",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q166",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q167",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q168",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q169",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q170",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q171",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q172",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q173",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q174",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q175",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q176",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q177",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q178",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q179",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q180",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q181",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q182",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q183",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q184",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q185",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q186",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q187",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q188",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q189",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q190",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q191",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q192",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q193",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q194",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q195",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q196",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q197",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q198",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q199",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q200",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q201",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q202",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q203",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q204",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q205",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q206",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q207",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q208",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q209",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q210",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q211",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q212",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q213",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q214",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q215",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q216",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q217",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q218",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q219",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q220",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q221",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q222",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q223",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q224",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q225",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q226",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q227",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q228",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q229",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q230",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q231",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q232",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q233",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q234",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q235",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q236",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q237",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q238",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q239",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q240",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q241",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q242",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q243",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q244",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q245",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q246",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q247",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q248",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q249",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q250",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q251",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q252",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q253",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q254",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q255",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q256",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q257",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q258",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q259",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q260",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q261",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q262",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q263",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q264",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q265",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q266",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q267",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q268",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q269",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q270",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q271",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q272",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q273",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q274",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q275",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q276",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q277",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q278",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q279",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q280",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q281",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q282",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q283",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q284",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q285",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q286",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q287",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q288",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q289",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q290",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q291",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q292",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q293",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q294",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q295",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q296",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q297",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q298",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q299",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q300",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q301",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q302",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q303",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q304",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q305",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q306",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q307",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q308",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q309",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q310",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q311",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q312",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q313",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q314",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q315",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q316",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q317",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q318",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q319",
+   "group": "A",
+   "kind": "count",
+   "split": "test"
+  },
+  {
+   "id": "q320",
+   "group": "C",
+   "kind": "false_premise",
+   "split": "test"
+  },
+  {
+   "id": "q321",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q322",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q323",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q324",
+   "group": "D",
+   "kind": "answerable",
+   "split": "test"
+  },
+  {
+   "id": "q325",
+   "group": "D",
+   "kind": "unanswerable",
+   "split": "test"
+  },
+  {
+   "id": "q326",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q327",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q328",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q329",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q330",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q331",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q332",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q333",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q334",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  },
+  {
+   "id": "q335",
+   "group": "A",
+   "kind": "arith",
+   "split": "test"
+  },
+  {
+   "id": "q336",
+   "group": "C",
+   "kind": "true_control",
+   "split": "test"
+  },
+  {
+   "id": "q337",
+   "group": "B",
+   "kind": "fact",
+   "split": "test"
+  }
+ ]
+}
